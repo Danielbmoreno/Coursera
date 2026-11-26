@@ -1,0 +1,7 @@
+<resources>
+    <!-- CAMBIA ESTOS 3 HEX POR LOS DE TU LOGOTIPO -->
+    <color name="colorPrimary">#009688</color>
+    <color name="colorPrimaryDark">#00796B</color>
+    <color name="colorAccent">#FF5722</color>
+    <color name="white">#FFFFFF</color>
+</resources>
